@@ -1,2 +1,0 @@
--r .hras/source/requirements-lock.txt
-PyYAML==6.0.3
